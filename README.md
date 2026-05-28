@@ -89,7 +89,8 @@ Verilog HDL compiler.
     endmodule
 
 ## OUTPUT:
-![1](https://github.com/user-attachments/assets/73e2e98c-7001-49c3-931c-4a8bae65693a)
+<img width="1452" height="794" alt="image" src="https://github.com/user-attachments/assets/f1ae6fae-6ac1-45e4-b84d-15641dec04ad" />
+
 
 
 // Verilog Code ripple counter
@@ -155,7 +156,8 @@ Verilog HDL compiler.
     endmodule
 
 ## OUTPUT:
-![2](https://github.com/user-attachments/assets/0af7265f-7e3d-47df-9550-775841885e6a)
+<img width="1453" height="790" alt="image" src="https://github.com/user-attachments/assets/0a016570-2515-4d04-b60f-a3182f6b92cf" />
+
 
 ## Conclusion:
 The 4-bit Ripple Carry Adder was successfully designed and implemented using Verilog HDL with the help of a task for the full adder logic. The testbench verified that the ripple carry adder correctly computes the 4-bit sum and carry-out for various input combinations. The simulation results matched the expected outputs.
